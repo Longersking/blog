@@ -7,11 +7,9 @@ link: https://blog.longersking.site/p/2024-10-03-tortorise-aerich/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/142695606
 ---
-
-
 ## 数据库迁移
 
-#### 使用场景，当需要修改定义的数据库中表的数据时，就可以利用aerich进行迁移改动
+### 使用场景，当需要修改定义的数据库中表的数据时，就可以利用aerich进行迁移改动
 
 例如
 

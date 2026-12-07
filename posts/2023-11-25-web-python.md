@@ -7,7 +7,6 @@ link: https://blog.longersking.site/p/2023-11-25-web-python/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/134617293
 ---
-
 ## WEB安全之python
 
 ### python-pyc反编译
@@ -18,24 +17,34 @@ python类似java一样，存在编译过程，先将源码文件*.py编译成
 
 - 生成pyc文件
   创建一个py文件随便输入几句代码(1.py)
+
   ![image-20231122212024225](https://blog.longersking.site/assets/42e7807ca9af190d.webp)
+
   通过python交互终端
-  ```python
+
+```python
 >>>import py_compile
 >>>py_compile.compile("1.py")
 ```
+
   ![image-20231122212201574](https://blog.longersking.site/assets/9d40bfff9a118480.webp)
+
   ![image-20231122212244806](https://blog.longersking.site/assets/3be0e7ab6643fc89.webp)
+
   文件对应的目录会生成一个文件夹，里面就是pyc文件
+
   ![image-20231122212403745](https://blog.longersking.site/assets/6db0555867eeca9f.webp)
+
   或者使用python -m py_compile 1.py
   python -m compileall 存放py文件目录
 - 反编译pyc，将pyc文件转换为py文件
   安装uncompyle库
   命令行
-  ```
+
+```
 uncompyle6  1.pyc > 2.py
 ```
+
   此方法尝试没有成功
   或者使用在线工具
   [python反编译 - 在线工具 (tool.lu)](https://tool.lu/pyc/)

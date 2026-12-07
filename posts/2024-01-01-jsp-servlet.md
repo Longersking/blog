@@ -7,7 +7,6 @@ link: https://blog.longersking.site/p/2024-01-01-jsp-servlet/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/135325305
 ---
-
 ## servlet配置
 
 环境配置2023.12.31 idea配置搭建

@@ -7,8 +7,6 @@ link: https://blog.longersking.site/p/2024-09-24-fastapi-orm/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/142472035
 ---
-
-
 ## FastAPI结合ORM数据库框架
 
 #### fastapi和两款orm类型数据库连接框架兼容较好：

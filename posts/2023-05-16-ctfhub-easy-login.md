@@ -7,7 +7,6 @@ link: https://blog.longersking.site/p/2023-05-16-ctfhub-easy-login/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/130713949
 ---
-
 ## CTF案例:[CTFHub](https://www.ctfhub.com/#/challenge)
 
  打开环境一个正常的登录页面

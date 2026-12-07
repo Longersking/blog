@@ -7,7 +7,6 @@ link: https://blog.longersking.site/p/2023-10-31-oneforall/
 source: csdn
 original_url: https://blog.csdn.net/longwanlian/article/details/134149568
 ---
-
 下载地址[GitHub - shmilylty/OneForAll: OneForAll是一款功能强大的子域收集工具](https://github.com/shmilylty/OneForAll)
 
 下载完成后进入项目目录
