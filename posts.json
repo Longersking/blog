@@ -1,5 +1,17 @@
 [
  {
+  "title": "AI Infra 01：GPU 拓扑与通信距离",
+  "date": "2026-12-08",
+  "category": "技术文章",
+  "tags": [
+   "GPU",
+   "NVLink",
+   "集群网络",
+   "AI Infra"
+  ],
+  "url": "https://blog.longersking.site/p/2026-12-08-ai-infra-01-gpu/"
+ },
+ {
   "title": "tortorise数据库迁移变化aerich",
   "date": "2024-10-03",
   "category": "技术文章",
